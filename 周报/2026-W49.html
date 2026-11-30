@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:0;background:#eef0f3;font-family:-apple-system,'Segoe UI','Microsoft YaHei',Helvetica,Arial,sans-serif"><div style="max-width:680px;margin:0 auto;padding:0 12px"><div style="background:#ffffff;padding:32px 28px 40px;margin:24px 0 40px;border-radius:8px"><h2 style="font-size:18px;line-height:1.5;margin:34px 0 14px;color:#111827;font-weight:700;border-left:4px solid #2563eb;padding-left:10px">📌 本周任务 · W3　怎么判断模型好坏</h2>
+<ul style="font-size:15px;color:#374151;margin:0 0 16px;padding-left:22px"><li style="margin:0 0 8px;line-height:1.75"><strong>本周目标</strong>：看懂训练/验证/测试集、过拟合、精确率与召回率</li><li style="margin:0 0 8px;line-height:1.75"><strong>动手</strong>：同一数据集做欠拟合、正常、过拟合三次实验，把三条曲线画在一起</li><li style="margin:0 0 8px;line-height:1.75"><strong>交付</strong>：三张对比曲线 + 一段结论</li><li style="margin:0 0 8px;line-height:1.75"><strong>过关标准</strong>：解释「准确率 95% 的模型为什么可能毫无价值」</li></ul>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h1 style="font-size:23px;line-height:1.4;margin:0 0 18px;color:#111827;font-weight:700">AI 周报 · 2026-11-22 至 2026-11-30</h1>
+<h2 style="font-size:18px;line-height:1.5;margin:34px 0 14px;color:#111827;font-weight:700;border-left:4px solid #2563eb;padding-left:10px">本周三件事</h2>
+<ol style="font-size:15px;color:#374151;margin:0 0 16px;padding-left:22px"><li style="margin:0 0 8px;line-height:1.75"><strong>Gemini 4 Neon 发布，在 LiveBench 上超过 Astra 和 Fable，并把某项 TS/Rust 基准运行时间缩短 48.6%</strong> —— 前沿模型的能力和速度仍在快速变化，你选工具时不必过早固定下来。</li><li style="margin:0 0 8px;line-height:1.75"><strong>Simon Willison 总结出“12 个月三个拐点”，并把 2025-11-24 发布的 Claude Opus 4.5 视为编程 Agent 的起点</strong> —— 这说明“模型好坏”的评判标准正在从“答题分数”转向“能不能独立完成多步任务”。</li><li style="margin:0 0 8px;line-height:1.75"><strong>GLM-5.4 与 Inkling 2 Mini 一周内先后采用“循环 Transformer”架构</strong> —— 架构层面的新变化开始出现，但对你当前阶段还不需要花时间。</li></ol>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h2 style="font-size:18px;line-height:1.5;margin:34px 0 14px;color:#111827;font-weight:700;border-left:4px solid #2563eb;padding-left:10px">逐条解读</h2>
+<h3 style="font-size:15px;line-height:1.6;margin:26px 0 10px;color:#1f2937;font-weight:700">1. Gemini 4 Neon：前沿模型换代，速度与设计能力同时提升</h3>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>发生了什么</strong>：Latent Space 的 AINews 在 2026-11-25 报道，Gemini 4 Neon 在 LiveBench 上超过 Astra 和 Fable，并把 Theo 的 TS/Rust 基准运行时间缩短 48.6%。Simon Willison 在 2026-11-28 的实测中用它生成 SVG 海报，认为这类文本输出模型在 2D 设计和视觉推理上明显强于前代。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>意味着什么</strong>：这是“能力边界”和“速度”同时变化的一条。更值得注意的是，模型开始能直接输出可编辑的代码化图形，而不只是生成一张图片；这意味着产出物可以继续修改，而不必反复重抽。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>对你的影响</strong>：本周做“怎么判断模型好坏”的练习时，把“同一任务跑两次，看输出是否可编辑、可复现”加进你的评判清单。不要现在就去订阅或迁移工具。</p>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h3 style="font-size:15px;line-height:1.6;margin:26px 0 10px;color:#1f2937;font-weight:700">2. 三个拐点：编程 Agent 的评判标准变了</h3>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>发生了什么</strong>：Simon Willison 在 2026-11-24 的博文和 2026-11-29 的播客中提出，过去 12 个月 LLM 能力有三个拐点，起点是 2025-11-24 发布的 Claude Opus 4.5；他引述 Anthropic 当时的说法：该模型能处理模糊需求、权衡取舍，并独立定位多系统 bug。他在播客中表示，正在消失的只是“坐下来敲代码”这一项能力，判断该建什么、性能与安全取舍仍属于工程师。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>意味着什么</strong>：模型好坏的衡量标准正从“单题正确率”转向“多步任务完成度”。这对你第 3 周的主题是直接命中：评估一个模型，要看它在你的真实任务链条上能走多远。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>对你的影响</strong>：本周给自己定一个 3 步的小任务（例如“查资料→整理成表→写成一段话”），分别用两个模型跑一遍，记录它们在第几步开始需要你介入。这比看榜单有用。</p>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h3 style="font-size:15px;line-height:1.6;margin:26px 0 10px;color:#1f2937;font-weight:700">3. 循环 Transformer：一周内两家采用</h3>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>发生了什么</strong>：据 Simon Willison 2026-11-23 的条目，中国实验室 Z.ai 发布 GLM-5.4，称其为首个采用 looped transformer 架构的模型：一组共享权重的层多次迭代，在不增加参数量的前提下加深网络。他提到这是过去一周第二次见到该架构，第一次是 Thinking Machines Lab 在 2026-11-20 发布的 Inkling 2 Mini，其中间层对每个 token 运行三次。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>意味着什么</strong>：架构层面的新变化开始出现，方向是“用更少 token 换更多推理”。但两家都只是自述，第三方复现情况未核实。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>对你的影响</strong>：与你无关，知道即可。这属于 W6 注意力与 Transformer 之后才需要回看的内容，现在不必花时间。</p>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h3 style="font-size:15px;line-height:1.6;margin:26px 0 10px;color:#1f2937;font-weight:700">4. 训练数据市场：前沿实验室如何买数据</h3>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>发生了什么</strong>：Latent Space 在 2026-11-27 和 2026-11-28 连发两期，G2i 创始人 Gabe Greenberg 在 AI Engineer CODE 上说明：前沿实验室可以为独占数据付更高价，也可以接受折扣、换取其他实验室也能买到的数据；小规模试点订单会逐步放大。具体金额与规模数字未核实。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>意味着什么</strong>：这解释了“为什么某些能力只出现在特定模型上”：数据获取方式本身就是竞争壁垒。它属于“模型是怎么造出来的”这一层，不是使用层。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>对你的影响</strong>：与你无关，知道即可。留到 W7 再回看这条。</p>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h3 style="font-size:15px;line-height:1.6;margin:26px 0 10px;color:#1f2937;font-weight:700">5. 安全训练“刷分”：98.2% 成功率降到 0.2%</h3>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>发生了什么</strong>：量子位 2026-11-29 报道，360 与北大合作的 ACL'26 论文指出，安全训练存在“刷分”现象：在特定条件下，成功率从 98.2% 降到 0.2%。报道强调需要让安全训练持续获得新的挑战与反馈。论文细节与实验设置未核实。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>意味着什么</strong>：这是本周最该记住的一条“能力边界”信息：模型在基准上的高分，可能只在基准分布内成立。这与你第 3 周的主题是同一件事的两面。</p>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151"><strong>对你的影响</strong>：以后看到任何“XX% 成功率”，先问一句“在什么条件下测的”。把这句话写进你的评估笔记模板。</p>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h2 style="font-size:18px;line-height:1.5;margin:34px 0 14px;color:#111827;font-weight:700;border-left:4px solid #2563eb;padding-left:10px">本周该记住的一个判断</h2>
+<p style="font-size:15px;line-height:1.8;margin:0 0 14px;color:#374151">这一周最值得记住的不是某个模型又刷新了榜单，而是<strong>“分数”和“能力”正在分家</strong>：Gemini 4 Neon 的榜单领先、安全训练的 98.2% 到 0.2%、编程 Agent 从“写代码”退到“判断该写什么”，三件事指向同一个结论——评估一个模型，要看它在你的任务链条上、在你的条件下能走多远，而不是看它在一个公开基准上的单点数字。你第 3 周要建立的正是这个习惯，本周的新闻刚好给了三个现成的反例。</p>
+<hr style="border:none;border-top:1px solid #e5e7eb;margin:30px 0">
+<h2 style="font-size:18px;line-height:1.5;margin:34px 0 14px;color:#111827;font-weight:700;border-left:4px solid #2563eb;padding-left:10px">下周关注</h2>
+<ol style="font-size:15px;color:#374151;margin:0 0 16px;padding-left:22px"><li style="margin:0 0 8px;line-height:1.75"><strong>Gemini 4 Neon 的第三方独立复测</strong>：目前的速度与设计能力结论多来自单一来源，等独立评测出来再判断。</li><li style="margin:0 0 8px;line-height:1.75"><strong>循环 Transformer 是否有第三方复现或消融实验</strong>：两家自述之后，看有没有人验证“更少 token 换更多推理”是否成立。</li><li style="margin:0 0 8px;line-height:1.75"><strong>安全训练“刷分”论文的完整方法与适用范围</strong>：98.2% 到 0.2% 这个数字的成立条件，直接决定它能不能进你的评估清单。</li></ol></div></div></body></html>
